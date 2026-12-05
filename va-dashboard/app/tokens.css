@@ -1,0 +1,37 @@
+/* ===== DESIGN TOKENS — the one place to change the look (Notion-style dark) ===== */
+:root {
+  /* surfaces */
+  --bg: #191919;            /* main area */
+  --bg-sidebar: #202020;    /* sidebar */
+  --bg-raised: #252525;     /* cards, modals, inputs */
+  --bg-hover: #2c2c2c;      /* row hover */
+  --bg-active: #333333;     /* active sidebar row */
+  --bg-zebra: #1d1d1d;      /* table zebra */
+  --border: #2f2f2f;
+  --border-strong: #3d3d3d;
+  /* text */
+  --text: rgba(255,255,255,.88);
+  --text-muted: #9b9b9b;
+  --text-faint: #6f6f6f;
+  /* semantic */
+  --accent: #2383e2;
+  --accent-hover: #3b94ee;
+  --good: #3fb950;          /* Active dot */
+  --bad: #eb5757;           /* Inactive dot / danger */
+  --warn: #e0a030;
+  /* spacing scale (4px base) */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px;
+  /* radius, type */
+  --r: 6px; --r-lg: 10px;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --fs-sm: 12px; --fs: 14px; --fs-lg: 16px; --fs-h1: 32px; --fs-h2: 18px;
+  --sidebar-w: 260px;
+  /* motion — hover, focus, press (subtle; disabled under prefers-reduced-motion) */
+  --motion: 150ms ease;
+  --lift: -1px;
+  --shadow-lift: 0 4px 12px rgba(0,0,0,.32);
+  --shadow-card: 0 6px 18px rgba(0,0,0,.28);
+  --focus-ring: 0 0 0 3px rgba(35,131,226,.45);
+}
+
