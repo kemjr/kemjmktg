@@ -1,24 +1,34 @@
-/* ===== DESIGN TOKENS — the one place to change the look (Notion-style dark) ===== */
+/* ===== DESIGN TOKENS — the one place to change the look (blue-to-silver) ===== */
 :root {
-  /* surfaces */
-  --bg: #191919;            /* main area */
-  --bg-sidebar: #202020;    /* sidebar */
-  --bg-raised: #252525;     /* cards, modals, inputs */
-  --bg-hover: #2c2c2c;      /* row hover */
-  --bg-active: #333333;     /* active sidebar row */
-  --bg-zebra: #1d1d1d;      /* table zebra */
-  --border: #2f2f2f;
-  --border-strong: #3d3d3d;
-  /* text */
-  --text: rgba(255,255,255,.88);
-  --text-muted: #9b9b9b;
-  --text-faint: #6f6f6f;
+  /* surfaces — deep navy / steel, not flat black */
+  --bg: #0c1522;
+  --bg-sidebar: #101c2e;
+  --bg-raised: #172234;
+  --bg-hover: #223049;
+  --bg-active: #2a3b58;
+  --bg-zebra: #141f30;
+  --border: #2a3c54;
+  --border-strong: #3d5472;
+  /* text — cool silver-white */
+  --text: rgba(236,242,250,.94);
+  --text-muted: #9aa8bc;
+  --text-faint: #6d7c90;
   /* semantic */
-  --accent: #2383e2;
-  --accent-hover: #3b94ee;
+  --accent: #3b8eef;
+  --accent-hover: #5aa3f7;
   --good: #3fb950;          /* Active dot */
   --bad: #eb5757;           /* Inactive dot / danger */
   --warn: #e0a030;
+  /* gradients */
+  --grad-page: linear-gradient(165deg, #081018 0%, #0e1a2c 36%, #16304a 68%, #1c364e 100%);
+  --grad-sidebar: linear-gradient(180deg, #1a2e4e 0%, #122038 48%, #0c1626 100%);
+  --grad-primary: linear-gradient(180deg, #5aa6f5 0%, #2a78d8 100%);
+  --grad-primary-hover: linear-gradient(180deg, #6bb4fb 0%, #3486e6 100%);
+  --grad-sheen: linear-gradient(180deg, rgba(220,230,245,.07), transparent 32%);
+  --grad-title-line: linear-gradient(90deg, #6aa8f0 0%, #cfd8e6 48%, #8a9cb4 100%);
+  --grad-login:
+    radial-gradient(ellipse 80% 55% at 50% 38%, rgba(80,140,210,.26), transparent 62%),
+    linear-gradient(165deg, #081018 0%, #102038 42%, #1a3450 78%, #243c56 100%);
   /* spacing scale (4px base) */
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px;
   /* radius, type */
@@ -30,8 +40,8 @@
   /* motion — hover, focus, press (subtle; disabled under prefers-reduced-motion) */
   --motion: 150ms ease;
   --lift: -1px;
-  --shadow-lift: 0 4px 12px rgba(0,0,0,.32);
-  --shadow-card: 0 6px 18px rgba(0,0,0,.28);
-  --focus-ring: 0 0 0 3px rgba(35,131,226,.45);
+  --shadow-lift: 0 4px 16px rgba(20,50,100,.38);
+  --shadow-card: 0 8px 24px rgba(15,40,80,.36);
+  --shadow-glow: 0 0 0 1px rgba(186,206,230,.22), 0 8px 24px rgba(40,90,160,.28);
+  --focus-ring: 0 0 0 3px rgba(59,142,239,.45);
 }
-
